@@ -1,0 +1,176 @@
+/* Global reset */
+
+.sunflower-medium {
+  font-family: "Sunflower", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Sunflower", sans-serif;
+}
+
+/* Layout */
+body {
+  background-color: #ea7e02;
+  /* height: 100vh; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.nav-item {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+.nav-item.active{
+    text-decoration: underline;
+    
+}
+
+#content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+  width: 100%;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+}
+
+/* Tab content visibility */
+.page-content {
+  display: none;
+}
+
+.page-content.active {
+  display: flex;
+}
+
+/* Home / hero section */
+.hero {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.4)),
+    url("./assets/restaurant-background.png");
+  color: #fff;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.introduction {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: 50px;
+  justify-content: center;
+}
+
+.hero-menu-btn {
+  padding: 10px;
+  background-color: #ea7e02;
+  color: #ffffff;
+  width: 30%;
+  font-size: 1.5rem;
+}
+
+.hero-menu-btn:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.hero-menu-btn:active{
+    background-color: #c86d05;
+    transform: scale(0.98);
+}
+/* Menu section */
+.menu, .contact{
+  flex: 1;
+  height: 100%;
+  background-color: #ffdba9;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.item-div{
+    width: 100%;
+    margin-top: 10px;
+}
+.menu {
+    padding: 20px;
+}
+
+.menu h1 {
+    padding: 5px;
+}
+/* Cards */
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: rgb(182, 207, 255);
+  border: 5px solid #ffae00;
+  padding: 10px;
+  border-radius: 20px;
+  width: 350px;
+  height: 500px;
+}
+
+.menu-card p {
+  font-size: 1rem;
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-around;
+}
+
+.contact {
+    height: 100vh;
+}
+.hours-of-ops{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(182, 207, 255);
+    width: 50%;
+    margin: 20px;
+    border-radius: 20px;
+    padding: 20px;
+    border: 5px solid orange;
+    color: rgb(0, 0, 0);
+}
+
+.contact-info{
+    display: flex;
+    justify-content: space-around;
+    gap:20px;
+}
+.contact .li {
+    list-style: none;
+}
